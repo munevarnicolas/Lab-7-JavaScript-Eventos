@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contador de Likea</title>
+</head>
+<body>
+    <h1>Red Social contador Likes</h1>
+
+    <h2>Crear Publicación</h2>
+    <form id="miFormulario">
+        <p>Título:</p>
+        <input type="text" id="titulo">
+        
+        <p>Descripción:</p>
+        <textarea id="descripcion"></textarea>
+        
+        <p>Imagen:</p>
+        <input type="file" id="imagen" accept="image/*">
+        
+        <br><br>
+        <button type="submit">Publicar</button>
+    </form>
+
+    <hr>
+
+    <h2>Publicaciones</h2>
+    <div id="feed"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
